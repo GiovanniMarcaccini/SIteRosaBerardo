@@ -104,6 +104,7 @@
 
     /* ── Footer partial ── */
     'Todos os direitos reservados.': { en: 'All rights reserved.', fr: 'Tous droits réservés.' },
+    'Desenvolvido por':             { en: 'Developed by',         fr: 'Développé par' },
     'Voltar ao topo':     { en: 'Back to top',      fr: 'Retour en haut' },
 
     /* ── Página: A Cineasta (wiso) ── */

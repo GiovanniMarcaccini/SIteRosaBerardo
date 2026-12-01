@@ -180,6 +180,26 @@
     font-family: inherit;
 }
 
+/* Crédito do desenvolvedor */
+.rb-footer-dev {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 18px;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.rb-footer-dev img {
+    display: block;
+    height: 36px;
+    width: auto;
+    opacity: 0.85;
+}
+
 /* ============================================
    8. BOTÃO VOLTAR AO TOPO
    ============================================ */
@@ -300,6 +320,15 @@
 
     .rb-footer-copyright {
         font-size: 12px;
+    }
+
+    .rb-footer-dev {
+        font-size: 10px;
+        gap: 10px;
+    }
+
+    .rb-footer-dev img {
+        height: 30px;
     }
     
     .rb-scroll-top {
