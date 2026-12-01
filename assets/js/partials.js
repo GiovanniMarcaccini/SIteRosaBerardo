@@ -1,8 +1,3 @@
-function getBasePath() {
-    // Se estiver em /pages/..., precisa voltar 1 nível
-    return window.location.pathname.includes("/pages/") ? "../" : "";
-  }
-
   function loadPartial(id, url, onDone) {
     fetch(url)
       .then(res => {
@@ -34,7 +29,7 @@ function getBasePath() {
     }
 
     // Marca o link ativo comparando o nome do arquivo atual
-    const current = (window.location.pathname.split("/").pop() || "indexvn.html");
+    const current = (window.location.pathname.split("/").pop() || "index.html");
     document.querySelectorAll(".rb-menu a, .rb-mobile-menu a").forEach(link => {
       const href = (link.getAttribute("href") || "").split("/").pop();
       if (href && href === current && !link.classList.contains("rb-logo")) {
@@ -44,14 +39,14 @@ function getBasePath() {
   }
 
   // Injeta logo/ano/scroll-top do footer (scripts inline não rodam via innerHTML)
-  function initFooter(base) {
+  function initFooter() {
     const logoImg = document.getElementById("rb-footer-logo-img");
     const logoLink = document.getElementById("rb-footer-logo-link");
     if (logoImg && !logoImg.getAttribute("src")) {
-      logoImg.src = base + "assets/img/fotos-originais/novalogo_paraMudarCor.png";
+      logoImg.src = "assets/img/logo/logo.png";
     }
     if (logoLink) {
-      logoLink.href = base + "pages/indexvn.html";
+      logoLink.href = "index.html";
     }
 
     const yearEl = document.getElementById("rb-footer-year");
@@ -72,16 +67,15 @@ function getBasePath() {
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    const base = getBasePath();
     // Verificar se os elementos existem antes de tentar carregar
     const headerEl = document.getElementById("site-header");
     const footerEl = document.getElementById("site-footer");
 
     if (headerEl) {
-      loadPartial("site-header", `${base}partials/header.html`, initHeader);
+      loadPartial("site-header", "partials/header.html", initHeader);
     }
 
     if (footerEl) {
-      loadPartial("site-footer", `${base}partials/footer.html`, () => initFooter(base));
+      loadPartial("site-footer", "partials/footer.html", initFooter);
     }
   });

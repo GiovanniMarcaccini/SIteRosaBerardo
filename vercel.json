@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    { "source": "/pages/indexvn.html", "destination": "/", "permanent": true },
+    { "source": "/pages/wiso-cineasta.html", "destination": "/a-cineasta.html", "permanent": true },
+    { "source": "/pages/blog.html", "destination": "/imprensa.html", "permanent": true },
+    { "source": "/pages/:page(galeria|revistas|filmografia|contato).html", "destination": "/:page.html", "permanent": true },
+    { "source": "/pages/:path*", "destination": "/", "permanent": true }
+  ]
+}
