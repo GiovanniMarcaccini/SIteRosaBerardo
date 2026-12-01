@@ -5,26 +5,20 @@
     <meta name="format-detection" content="telephone=no" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no, minimal-ui"/>
-    
+
     <!-- fonts collection 1 -->
     <link href='https://fonts.googleapis.com/css?family=Lato:300,400,700' rel='stylesheet' type='text/css'>
     <link href='https://fonts.googleapis.com/css?family=Raleway:300,400,700' rel='stylesheet' type='text/css'>
-    <link href='https://fonts.googleapis.com/css?family=Droid+Serif:400italic,700italic' rel='stylesheet' type='text/css'>
+    <link href='https://fonts.googleapis.com/css?family=Droid+Serif:400,400italic,700italic' rel='stylesheet' type='text/css'>
 
     <link href="../assets/css/modesto/bootstrap.min.css" rel="stylesheet" type="text/css" />
     <link href="../assets/css/modesto/bootstrap.extension.css" rel="stylesheet" type="text/css" />
     <link href="../assets/css/modesto/font-awesome.min.css" rel="stylesheet" type="text/css" />
     <link rel="stylesheet" href="../assets/css/header-rb.css">
+    <link href="../assets/css/footer-zeo.css" rel="stylesheet" type="text/css" />
     <link href="../assets/css/modesto/style.css" rel="stylesheet" type="text/css" />
-    <link href="../assets/css/modesto/swiper.css" rel="stylesheet" type="text/css" />
-    <link href="../assets/css/revistas-modesto.css" rel="stylesheet" type="text/css" />
+    <link href="../assets/css/revistas-rb.css" rel="stylesheet" type="text/css" />
 
-    <!--[if lt IE 9]>
-        <link rel="stylesheet" type="text/css" href="../assets/css/ie8-and-down.css" />
-    <![endif]-->
-    <!--[if IE 9]>
-        <link href="../assets/css/ie9.css" rel="stylesheet" type="text/css" />
-    <![endif]-->
     <link rel="shortcut icon" href="../assets/img/favicon.ico" />
   	<title>Revistas - Rosa Berardo</title>
 </head>
@@ -33,222 +27,126 @@
     <!-- LOADER -->
     <div id="loader-wrapper"></div>
 
-    <div id="content-block">
-        <!-- HEADER -->
-        <header class="type-4 light fixed">
-            <div class="wide-container-fluid">
-                <div class="row">
-                    <div class="col-xs-6 col-sm-8 col-sm-offset-2 col-sm-text-center">
-                        <a class="logo" href="indexvn.html"><img src="../assets/img/logo.png" alt="" /></a>  
-                    </div>
-                    <div class="col-xs-6 col-sm-2 text-right">
-                        <div class="hamburger-icon open-overlay" data-rel="1">
-                            <span></span>
-                            <span></span>
-                            <span></span>
-                        </div>
-                    </div>
-                </div>
+    <div id="content-block" class="rb-revistas">
+
+        <!-- HEADER (nav padronizada do site) -->
+        <div id="site-header"></div>
+
+        <!-- HERO -->
+        <section class="rb-hero">
+            <div class="rb-hero__bg" style="background-image: url(../assets/img/fotos-para-o-site/revistas/capa1.webp);"></div>
+            <div class="rb-hero__inner">
+                <div class="rb-hero__kicker">Rosa Berardo na mídia</div>
+                <h1 class="rb-hero__title">REVISTAS</h1>
+                <div class="rb-hero__rule"></div>
+                <p class="rb-hero__desc">Publicações, entrevistas e coberturas que registram a trajetória da cineasta ao longo dos anos.</p>
             </div>
-            <div class="close-layer toggle-visibility"><div class="button-close"></div></div>
-        </header>
+        </section>
 
-        <!-- CARROSSEL COMPLETO -->
-        <div class="page-height">
-            <div class="homepage-14-container">
-                <div class="homepage-14-slider style-1">
-                    <div class="swiper-container" data-speed="1000" data-parallax="1">
-                        <div class="swiper-button-prev swiper-button hidden-xs style-3"></div>
-                        <div class="swiper-button-next swiper-button hidden-xs style-3"></div>
-                        <div class="swiper-wrapper">
-                            <div class="swiper-slide" style="background-image: url(../assets/img/fotos-para-o-site/revistas/capa1.jpg);">
-                                <div class="full-size valign-middle">
-                                    <div class="valign-text-wrapper text-center">
-                                        <div class="slide-title h2" data-swiper-parallax="-800"><b>REVISTAS</b></div>
-                                        <div class="empty-space col-xs-b15"></div>
-                                        <div class="banner-max-width">
-                                            <div class="slide-description simple-article large grey" data-swiper-parallax="-400">Rosa Berardo na mídia - Publicações e coberturas</div>
-                                        </div>
-                                        <div class="empty-space col-xs-b35"></div>
-                                        <div data-swiper-parallax="-300">
-                                            <a href="../assets/img/fotos-para-o-site/revistas/Revista1.pdf" target="_blank" class="button type-3 grey">ver revista</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="swiper-slide" style="background-image: url(../assets/img/fotos-para-o-site/revistas/capa2.jpg);">
-                                <div class="full-size valign-middle">
-                                    <div class="valign-text-wrapper text-center">
-                                        <div class="slide-title h2" data-swiper-parallax="-800"><b>REVISTAS</b></div>
-                                        <div class="empty-space col-xs-b15"></div>
-                                        <div class="banner-max-width">
-                                            <div class="slide-description simple-article large grey" data-swiper-parallax="-400">Rosa Berardo na mídia - Publicações e coberturas</div>
-                                        </div>
-                                        <div class="empty-space col-xs-b35"></div>
-                                        <div data-swiper-parallax="-300">
-                                            <a href="../assets/img/fotos-para-o-site/revistas/revista2.pdf" target="_blank" class="button type-3 grey">ver revista</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="swiper-slide" style="background-image: url(../assets/img/fotos-para-o-site/revistas/capa3.jpg);">
-                                <div class="full-size valign-middle">
-                                    <div class="valign-text-wrapper text-center">
-                                        <div class="slide-title h2" data-swiper-parallax="-800"><b>REVISTAS</b></div>
-                                        <div class="empty-space col-xs-b15"></div>
-                                        <div class="banner-max-width">
-                                            <div class="slide-description simple-article large grey" data-swiper-parallax="-400">Rosa Berardo na mídia - Publicações e coberturas</div>
-                                        </div>
-                                        <div class="empty-space col-xs-b35"></div>
-                                        <div data-swiper-parallax="-300">
-                                            <a href="../assets/img/fotos-para-o-site/revistas/revista3.pdf" target="_blank" class="button type-3 grey">ver revista</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="swiper-slide" style="background-image: url(../assets/img/fotos-para-o-site/revistas/capa4.jpg);">
-                                <div class="full-size valign-middle">
-                                    <div class="valign-text-wrapper text-center">
-                                        <div class="slide-title h2" data-swiper-parallax="-800"><b>REVISTAS</b></div>
-                                        <div class="empty-space col-xs-b15"></div>
-                                        <div class="banner-max-width">
-                                            <div class="slide-description simple-article large grey" data-swiper-parallax="-400">Rosa Berardo na mídia - Publicações e coberturas</div>
-                                        </div>
-                                        <div class="empty-space col-xs-b35"></div>
-                                        <div data-swiper-parallax="-300">
-                                            <a href="../assets/img/fotos-para-o-site/revistas/revista4.pdf" target="_blank" class="button type-3 grey">ver revista</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="swiper-slide" style="background-image: url(../assets/img/fotos-para-o-site/revistas/capa5.jpg);">
-                                <div class="full-size valign-middle">
-                                    <div class="valign-text-wrapper text-center">
-                                        <div class="slide-title h2" data-swiper-parallax="-800"><b>REVISTAS</b></div>
-                                        <div class="empty-space col-xs-b15"></div>
-                                        <div class="banner-max-width">
-                                            <div class="slide-description simple-article large grey" data-swiper-parallax="-400">Rosa Berardo na mídia - Publicações e coberturas</div>
-                                        </div>
-                                        <div class="empty-space col-xs-b35"></div>
-                                        <div data-swiper-parallax="-300">
-                                            <a href="../assets/img/fotos-para-o-site/revistas/revista5.pdf" target="_blank" class="button type-3 grey">ver revista</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="swiper-slide" style="background-image: url(../assets/img/fotos-para-o-site/revistas/capa6.jpg);">
-                                <div class="full-size valign-middle">
-                                    <div class="valign-text-wrapper text-center">
-                                        <div class="slide-title h2" data-swiper-parallax="-800"><b>REVISTAS</b></div>
-                                        <div class="empty-space col-xs-b15"></div>
-                                        <div class="banner-max-width">
-                                            <div class="slide-description simple-article large grey" data-swiper-parallax="-400">Rosa Berardo na mídia - Publicações e coberturas</div>
-                                        </div>
-                                        <div class="empty-space col-xs-b35"></div>
-                                        <div data-swiper-parallax="-300">
-                                            <a href="../assets/img/fotos-para-o-site/revistas/revista6.pdf" target="_blank" class="button type-3 grey">ver revista</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="swiper-pagination visible-xs"></div>
-                    </div>
-                    <div class="scroll-button style-3 hidden-xs"></div>
-                </div>
+        <!-- GRID DE REVISTAS -->
+        <section class="rb-section">
+            <div class="rb-intro">
+                <div class="rb-intro__eyebrow">Acervo</div>
+                <h2 class="rb-intro__title"></h2>
+                <p class="rb-intro__text">Cada capa é uma publicação completa. Clique para ler a edição na íntegra.</p>
             </div>
-        </div>
 
-        <div class="empty-space col-xs-b15 col-sm-b110"></div>
+            <div class="rb-grid">
 
-        <!-- BLOCOS DE PORTFOLIO PREVIEW -->
-        <div class="container">
-            <div class="row">
-                <div class="col-md-12">
-                    <a href="../assets/img/fotos-para-o-site/revistas/Revista1.pdf" target="_blank" class="homepage-portfolio-preview mouseover">
-                        <span class="image full-size" style="background-image: url(../assets/img/fotos-para-o-site/revistas/capa1.jpg);"></span>
-                        <span class="mouseover-helper-frame"></span>
-                        <span class="text h2 small light"><b>REVISTA 1</b></span>
+                <!-- Revista 1 -->
+                <article class="rb-mag">
+                    <a class="rb-mag__book" href="../assets/img/fotos-para-o-site/revistas/Revista1.pdf" target="_blank" rel="noopener" aria-label="Ler Revista 01">
+                        <span class="rb-mag__inside">
+                            <span class="rb-mag__more"><b>Ler mais</b><span>abrir edição</span><i></i></span>
+                        </span>
+                        <span class="rb-mag__cover">
+                            <span class="rb-mag__cover-front" style="background-image: url('../assets/img/fotos-para-o-site/revistas/capa1.webp');"></span>
+                            <span class="rb-mag__cover-back"></span>
+                        </span>
                     </a>
-                </div>
-            </div> 
+                    <div class="rb-mag__label">Revista 01<small>publicação</small></div>
+                </article>
 
-            <div class="empty-space col-xs-b15 col-sm-b110"></div>
-
-            <div class="row">
-                <div class="col-md-12">
-                    <a href="../assets/img/fotos-para-o-site/revistas/revista2.pdf" target="_blank" class="homepage-portfolio-preview mouseover">
-                        <span class="image full-size" style="background-image: url(../assets/img/fotos-para-o-site/revistas/capa2.jpg);"></span>
-                        <span class="mouseover-helper-frame"></span>
-                        <span class="text h2 small light"><b>REVISTA 2</b></span>
+                <!-- Revista 2 -->
+                <article class="rb-mag">
+                    <a class="rb-mag__book" href="../assets/img/fotos-para-o-site/revistas/revista2.pdf" target="_blank" rel="noopener" aria-label="Ler Revista 02">
+                        <span class="rb-mag__inside">
+                            <span class="rb-mag__more"><b>Ler mais</b><span>abrir edição</span><i></i></span>
+                        </span>
+                        <span class="rb-mag__cover">
+                            <span class="rb-mag__cover-front" style="background-image: url('../assets/img/fotos-para-o-site/revistas/capa2.webp');"></span>
+                            <span class="rb-mag__cover-back"></span>
+                        </span>
                     </a>
-                </div>
-            </div> 
+                    <div class="rb-mag__label">Revista 02<small>publicação</small></div>
+                </article>
 
-            <div class="empty-space col-xs-b15 col-sm-b110"></div>
-
-            <div class="row">
-                <div class="col-md-12">
-                    <a href="../assets/img/fotos-para-o-site/revistas/revista3.pdf" target="_blank" class="homepage-portfolio-preview mouseover">
-                        <span class="image full-size" style="background-image: url(../assets/img/fotos-para-o-site/revistas/capa3.jpg);"></span>
-                        <span class="mouseover-helper-frame"></span>
-                        <span class="text h2 small light"><b>REVISTA 3</b></span>
+                <!-- Revista 3 -->
+                <article class="rb-mag">
+                    <a class="rb-mag__book" href="../assets/img/fotos-para-o-site/revistas/revista3.pdf" target="_blank" rel="noopener" aria-label="Ler Revista 03">
+                        <span class="rb-mag__inside">
+                            <span class="rb-mag__more"><b>Ler mais</b><span>abrir edição</span><i></i></span>
+                        </span>
+                        <span class="rb-mag__cover">
+                            <span class="rb-mag__cover-front" style="background-image: url('../assets/img/fotos-para-o-site/revistas/capa3.webp');"></span>
+                            <span class="rb-mag__cover-back"></span>
+                        </span>
                     </a>
-                </div>
-            </div> 
+                    <div class="rb-mag__label">Revista 03<small>publicação</small></div>
+                </article>
 
-            <div class="empty-space col-xs-b15 col-sm-b110"></div>
-
-            <div class="row">
-                <div class="col-md-12">
-                    <a href="../assets/img/fotos-para-o-site/revistas/revista4.pdf" target="_blank" class="homepage-portfolio-preview mouseover">
-                        <span class="image full-size" style="background-image: url(../assets/img/fotos-para-o-site/revistas/capa4.jpg);"></span>
-                        <span class="mouseover-helper-frame"></span>
-                        <span class="text h2 small light"><b>REVISTA 4</b></span>
+                <!-- Revista 4 -->
+                <article class="rb-mag">
+                    <a class="rb-mag__book" href="../assets/img/fotos-para-o-site/revistas/revista4.pdf" target="_blank" rel="noopener" aria-label="Ler Revista 04">
+                        <span class="rb-mag__inside">
+                            <span class="rb-mag__more"><b>Ler mais</b><span>abrir edição</span><i></i></span>
+                        </span>
+                        <span class="rb-mag__cover">
+                            <span class="rb-mag__cover-front" style="background-image: url('../assets/img/fotos-para-o-site/revistas/capa4.webp');"></span>
+                            <span class="rb-mag__cover-back"></span>
+                        </span>
                     </a>
-                </div>
-            </div> 
+                    <div class="rb-mag__label">Revista 04<small>publicação</small></div>
+                </article>
 
-            <div class="empty-space col-xs-b15 col-sm-b110"></div>
-
-            <div class="row">
-                <div class="col-md-12">
-                    <a href="../assets/img/fotos-para-o-site/revistas/revista5.pdf" target="_blank" class="homepage-portfolio-preview mouseover">
-                        <span class="image full-size" style="background-image: url(../assets/img/fotos-para-o-site/revistas/capa5.jpg);"></span>
-                        <span class="mouseover-helper-frame"></span>
-                        <span class="text h2 small light"><b>REVISTA 5</b></span>
+                <!-- Revista 5 -->
+                <article class="rb-mag">
+                    <a class="rb-mag__book" href="../assets/img/fotos-para-o-site/revistas/revista5.pdf" target="_blank" rel="noopener" aria-label="Ler Revista 05">
+                        <span class="rb-mag__inside">
+                            <span class="rb-mag__more"><b>Ler mais</b><span>abrir edição</span><i></i></span>
+                        </span>
+                        <span class="rb-mag__cover">
+                            <span class="rb-mag__cover-front" style="background-image: url('../assets/img/fotos-para-o-site/revistas/capa5.webp');"></span>
+                            <span class="rb-mag__cover-back"></span>
+                        </span>
                     </a>
-                </div>
-            </div> 
+                    <div class="rb-mag__label">Revista 05<small>publicação</small></div>
+                </article>
 
-            <div class="empty-space col-xs-b15 col-sm-b110"></div>
-
-            <div class="row">
-                <div class="col-md-12">
-                    <a href="../assets/img/fotos-para-o-site/revistas/revista6.pdf" target="_blank" class="homepage-portfolio-preview mouseover">
-                        <span class="image full-size" style="background-image: url(../assets/img/fotos-para-o-site/revistas/capa6.jpg);"></span>
-                        <span class="mouseover-helper-frame"></span>
-                        <span class="text h2 small light"><b>REVISTA 6</b></span>
+                <!-- Revista 6 -->
+                <article class="rb-mag">
+                    <a class="rb-mag__book" href="../assets/img/fotos-para-o-site/revistas/revista6.pdf" target="_blank" rel="noopener" aria-label="Ler Revista 06">
+                        <span class="rb-mag__inside">
+                            <span class="rb-mag__more"><b>Ler mais</b><span>abrir edição</span><i></i></span>
+                        </span>
+                        <span class="rb-mag__cover">
+                            <span class="rb-mag__cover-front" style="background-image: url('../assets/img/fotos-para-o-site/revistas/capa6.webp');"></span>
+                            <span class="rb-mag__cover-back"></span>
+                        </span>
                     </a>
-                </div>
-            </div> 
+                    <div class="rb-mag__label">Revista 06<small>publicação</small></div>
+                </article>
 
-            <div class="empty-space col-xs-b15 col-sm-b60"></div>
-
-            <div class="empty-space col-xs-b55 col-sm-b110"></div>
-        </div>
+            </div>
+        </section>
 
         <!-- FOOTER -->
         <div id="site-footer"></div>
     </div>
 
     <script src="../assets/js/modesto/jquery-2.1.4.min.js"></script>
-    <script src="../assets/js/modesto/swiper.jquery.min.js"></script>
-    <script src="../assets/js/modesto/jquery.mousewheel.min.js"></script>
     <script src="../assets/js/modesto/global.js"></script>
     <script src="../assets/js/partials.js"></script>
-
-<script src="../assets/js/lang.js"></script>
+    <script src="../assets/js/lang.js"></script>
 </body>
 </html>
-

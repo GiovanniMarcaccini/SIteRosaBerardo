@@ -12,7 +12,7 @@
     position: relative;
     width: 100%;
     min-height: 500px;
-    background-image: url('/site/assets/img/fotos-originais/galeria-fine-arts-impressionismo/3F55225C-592E-4D2C-8E92-CCDCBA69AEC8_1_105_c.jpeg');
+    background-image: url('/site/assets/img/galeria/galeria-fine-arts-impressionismo/3F55225C-592E-4D2C-8E92-CCDCBA69AEC8_1_105_c.webp');
     /* Fallback caso a imagem não exista */
     background-color: #1a1a1a;
     background-size: cover;
@@ -54,6 +54,49 @@
 .rb-footer-content .container {
     max-width: 1200px;
     margin: 0 auto;
+}
+
+/* ============================================
+   3b. INFORMAÇÕES DE CONTATO
+   ============================================ */
+.rb-footer-contact {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px 70px;
+    margin-bottom: 40px;
+}
+
+.rb-footer-col {
+    text-align: center;
+    min-width: 180px;
+}
+
+.rb-footer-col h5 {
+    margin: 0 0 14px;
+    font-family: 'Raleway', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.rb-footer-col p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.rb-footer-col a {
+    color: rgba(255, 255, 255, 0.75);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.rb-footer-col a:hover {
+    color: #fff;
 }
 
 /* ============================================
@@ -249,7 +292,12 @@
         width: 80px;
         margin-bottom: 25px;
     }
-    
+
+    .rb-footer-contact {
+        gap: 26px;
+        margin-bottom: 30px;
+    }
+
     .rb-footer-copyright {
         font-size: 12px;
     }

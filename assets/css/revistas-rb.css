@@ -1,0 +1,351 @@
+/* ============================================================
+   REVISTAS — Rosa Berardo
+   Redesign editorial minimalista com efeito "revista que abre"
+   Escopo isolado sob .rb-revistas para não colidir com o global
+   ============================================================ */
+
+.rb-revistas {
+  --rb-ink: #1a1a1a;
+  --rb-ink-soft: #6b6b6b;
+  --rb-paper: #f7f5f1;
+  --rb-bg: #fafafa;
+  --rb-line: rgba(0, 0, 0, .12);
+  --rb-gold: #b08d57; /* acento discreto e elegante */
+  background: var(--rb-bg);
+  color: var(--rb-ink);
+  font-family: 'Lato', 'Raleway', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ---------- HERO ---------- */
+.rb-hero {
+  position: relative;
+  min-height: 62vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 160px 24px 120px;
+  overflow: hidden;
+  background: #111;
+}
+.rb-hero__bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  transform: scale(1.08);
+  filter: grayscale(.15) brightness(.55);
+}
+.rb-hero__bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,.55) 100%);
+}
+.rb-hero__inner { position: relative; z-index: 2; color: #fff; }
+.rb-hero__kicker {
+  font-family: 'Droid Serif', Georgia, serif;
+  font-style: italic;
+  font-size: 15px;
+  letter-spacing: .04em;
+  color: rgba(255,255,255,.82);
+  margin-bottom: 18px;
+}
+.rb-hero__title {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: clamp(38px, 8vw, 92px);
+  letter-spacing: .22em;
+  margin: 0 0 22px;
+  text-indent: .22em; /* compensa o tracking à direita */
+}
+.rb-hero__rule {
+  width: 54px;
+  height: 1px;
+  background: rgba(255,255,255,.6);
+  margin: 0 auto 22px;
+}
+.rb-hero__desc {
+  font-size: 15px;
+  letter-spacing: .03em;
+  color: rgba(255,255,255,.78);
+  max-width: 520px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ---------- SEÇÃO / INTRO ---------- */
+.rb-section { padding: 110px 24px 130px; }
+.rb-intro {
+  max-width: 720px;
+  margin: 0 auto 84px;
+  text-align: center;
+}
+.rb-intro__eyebrow {
+  font-family: 'Raleway', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .32em;
+  font-size: 11px;
+  color: var(--rb-gold);
+  margin-bottom: 16px;
+}
+.rb-intro__title {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 300;
+  font-size: clamp(24px, 4vw, 34px);
+  letter-spacing: .02em;
+  margin: 0 0 18px;
+  color: var(--rb-ink);
+}
+.rb-intro__text {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--rb-ink-soft);
+}
+
+/* ---------- GRID ---------- */
+.rb-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 90px 64px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+/* ---------- REVISTA (item) ---------- */
+.rb-mag { position: relative; }
+
+.rb-mag__book {
+  position: relative;
+  display: block;
+  aspect-ratio: 3 / 4;
+  perspective: 2000px;
+  text-decoration: none;
+  color: inherit;
+  z-index: 1;
+  transition: z-index 0s;
+}
+.rb-mag__book:hover,
+.rb-mag__book:focus-visible { z-index: 5; outline: none; }
+
+/* sombra de apoio no "chão" */
+.rb-mag__book::after {
+  content: "";
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  bottom: -18px;
+  height: 26px;
+  background: radial-gradient(ellipse at center, rgba(0,0,0,.28), rgba(0,0,0,0) 70%);
+  filter: blur(3px);
+  opacity: .55;
+  transition: opacity .6s ease, transform .6s ease;
+  z-index: 0;
+}
+.rb-mag__book:hover::after { opacity: .8; transform: scaleX(1.12); }
+
+/* páginas internas reveladas ao abrir */
+.rb-mag__inside {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(150deg, #fdfcf9 0%, #f0ece3 60%, #e7e1d4 100%);
+  border: 1px solid rgba(0,0,0,.06);
+  border-radius: 2px 4px 4px 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: inset 14px 0 26px -18px rgba(0,0,0,.4);
+}
+/* linhas de "texto" sutis pra dar cara de página */
+.rb-mag__inside::before {
+  content: "";
+  position: absolute;
+  top: 14%;
+  right: 12%;
+  width: 46%;
+  height: 42%;
+  background:
+    repeating-linear-gradient(180deg, rgba(0,0,0,.10) 0 1px, transparent 1px 12px);
+  opacity: .5;
+}
+/* borda de páginas empilhadas (espessura) */
+.rb-mag__inside::after {
+  content: "";
+  position: absolute;
+  top: 3px; bottom: 3px; right: 0;
+  width: 6px;
+  background: repeating-linear-gradient(90deg, #efe9dc 0 1px, #cfc7b4 1px 2px);
+  border-radius: 0 3px 3px 0;
+}
+
+/* mensagem central "Ler mais" */
+.rb-mag__more {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity .45s ease .28s, transform .45s ease .28s;
+}
+.rb-mag__book:hover .rb-mag__more,
+.rb-mag__book:focus-visible .rb-mag__more {
+  opacity: 1;
+  transform: translateY(0);
+}
+.rb-mag__more b {
+  display: block;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .28em;
+  font-size: 13px;
+  color: var(--rb-ink);
+  text-indent: .28em;
+}
+.rb-mag__more span {
+  display: block;
+  margin-top: 10px;
+  font-family: 'Droid Serif', Georgia, serif;
+  font-style: italic;
+  font-size: 12px;
+  color: var(--rb-gold);
+}
+.rb-mag__more i {
+  display: block;
+  width: 30px;
+  height: 1px;
+  background: var(--rb-ink);
+  margin: 14px auto 0;
+}
+
+/* a capa (gira como livro) */
+.rb-mag__cover {
+  position: absolute;
+  inset: 0;
+  transform-origin: left center;
+  transform-style: preserve-3d;
+  transition: transform .85s cubic-bezier(.3, .7, .25, 1),
+              box-shadow .85s ease;
+  z-index: 2;
+  box-shadow: 0 14px 30px -14px rgba(0,0,0,.55), 0 2px 6px rgba(0,0,0,.18);
+  border-radius: 2px 5px 5px 2px;
+}
+.rb-mag__book:hover .rb-mag__cover,
+.rb-mag__book:focus-visible .rb-mag__cover {
+  transform: rotateY(-162deg);
+  box-shadow: 26px 22px 44px -18px rgba(0,0,0,.5);
+}
+
+.rb-mag__cover-front,
+.rb-mag__cover-back {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: 2px 5px 5px 2px;
+  overflow: hidden;
+}
+/* frente = capa da revista (background-image vem inline no HTML) */
+.rb-mag__cover-front {
+  background-size: cover;
+  background-position: center;
+  background-color: #ddd;
+}
+/* vinco/lombada à esquerda */
+.rb-mag__cover-front::before {
+  content: "";
+  position: absolute;
+  top: 0; bottom: 0; left: 0;
+  width: 16px;
+  background: linear-gradient(90deg, rgba(0,0,0,.28), rgba(0,0,0,0));
+}
+/* brilho sutil ao virar */
+.rb-mag__cover-front::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, rgba(255,255,255,0) 55%, rgba(255,255,255,.22) 100%);
+  opacity: 0;
+  transition: opacity .85s ease;
+}
+.rb-mag__book:hover .rb-mag__cover-front::after { opacity: 1; }
+
+/* verso da capa = papel */
+.rb-mag__cover-back {
+  transform: rotateY(180deg);
+  background: linear-gradient(150deg, #f4f1ea, #e6e0d3);
+  box-shadow: inset -12px 0 24px -16px rgba(0,0,0,.45);
+}
+.rb-mag__cover-back::before {
+  content: "";
+  position: absolute;
+  top: 0; bottom: 0; right: 0;
+  width: 14px;
+  background: linear-gradient(270deg, rgba(0,0,0,.22), rgba(0,0,0,0));
+}
+
+/* rótulo abaixo */
+.rb-mag__label {
+  margin-top: 30px;
+  text-align: center;
+  font-family: 'Raleway', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .26em;
+  font-size: 12px;
+  color: var(--rb-ink);
+  text-indent: .26em;
+  transition: color .4s ease;
+}
+.rb-mag__label small {
+  display: block;
+  margin-top: 7px;
+  font-family: 'Droid Serif', Georgia, serif;
+  font-style: italic;
+  text-transform: none;
+  letter-spacing: .02em;
+  font-size: 12px;
+  color: var(--rb-ink-soft);
+}
+.rb-mag:hover .rb-mag__label { color: var(--rb-gold); }
+
+/* ---------- RESPONSIVO ---------- */
+@media (max-width: 991px) {
+  .rb-grid { grid-template-columns: repeat(2, 1fr); gap: 72px 48px; }
+}
+@media (max-width: 600px) {
+  .rb-grid { grid-template-columns: 1fr; gap: 64px; max-width: 340px; }
+  .rb-section { padding: 80px 24px 96px; }
+  .rb-intro { margin-bottom: 60px; }
+  /* no touch, a capa fica levemente entreaberta pra indicar interação */
+  .rb-mag__cover { transform: rotateY(-14deg); }
+}
+
+/* ---------- VARIANTE HOME (section de preview na index) ---------- */
+.rb-revistas--home .rb-grid { max-width: 1120px; }
+.rb-revistas__cta { text-align: center; margin-top: 80px; }
+.rb-more-link {
+  display: inline-block;
+  font-family: 'Raleway', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .28em;
+  font-size: 12px;
+  color: var(--rb-ink);
+  text-decoration: none;
+  text-indent: .28em;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--rb-ink);
+  transition: color .35s ease, border-color .35s ease;
+}
+.rb-more-link:hover { color: var(--rb-gold); border-color: var(--rb-gold); }
+
+@media (max-width: 600px) {
+  .rb-revistas__cta { margin-top: 56px; }
+}
+
+/* acessibilidade: reduzir movimento */
+@media (prefers-reduced-motion: reduce) {
+  .rb-mag__cover { transition: transform .1s linear; }
+  .rb-hero__bg { transform: none; }
+}
