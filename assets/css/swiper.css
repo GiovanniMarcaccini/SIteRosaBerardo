@@ -47,10 +47,10 @@
   -webkit-box-sizing: content-box;
   -moz-box-sizing: content-box;
   box-sizing: content-box;
-  cursor:url(/site/assets/img/fotos-para-o-site/drag.png) 16 9, ew-resize!important;
+  cursor:url(../img/fotos-para-o-site/drag.png) 16 9, ew-resize!important;
 }
 .swiper-container-vertical .swiper-wrapper{
-  cursor:url(/site/assets/img/fotos-para-o-site/drag-vertical.png) 8 16, ew-resize!important;
+  cursor:url(../img/fotos-para-o-site/drag-vertical.png) 8 16, ew-resize!important;
 }
 .swiper-container-android .swiper-slide,
 .swiper-wrapper {

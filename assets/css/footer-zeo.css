@@ -12,7 +12,7 @@
     position: relative;
     width: 100%;
     min-height: 500px;
-    background-image: url('/site/assets/img/galeria/galeria-fine-arts-impressionismo/3F55225C-592E-4D2C-8E92-CCDCBA69AEC8_1_105_c.webp');
+    background-image: url('../img/galeria/galeria-fine-arts-impressionismo/3F55225C-592E-4D2C-8E92-CCDCBA69AEC8_1_105_c.webp');
     /* Fallback caso a imagem não exista */
     background-color: #1a1a1a;
     background-size: cover;
@@ -315,5 +315,5 @@
    11. FALLBACK - IMAGEM NÃO ENCONTRADA
    ============================================ */
 /* Se a imagem footer-bg.jpg não existir, o background-color #1a1a1a será usado */
-/* Para trocar a imagem, substitua o arquivo em: /site/assets/img/footer-bg.jpg */
+/* Para trocar a imagem, troque o url() do background-image acima (caminho relativo a assets/css/) */
 
