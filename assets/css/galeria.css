@@ -1,7 +1,61 @@
 /* Galeria — álbuns e visualização em tela cheia */
 
+/* O template usa overflow:hidden no #content-block, o que impede a barra de abas de ficar
+   fixa (sticky). "clip" corta igual, mas não cria área de rolagem. */
+#content-block {
+  overflow: clip;
+}
+
+/* Abas: um álbum por vez (sem JS, todos aparecem em sequência) */
+.rb-album-tabs {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  padding: 22px 16px;
+  background: #fff;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.rb-album-tabs a {
+  font-family: 'Raleway', sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #999;
+  text-decoration: none;
+  padding-bottom: 6px;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.rb-album-tabs a:hover,
+.rb-album-tabs a:focus-visible {
+  color: #111;
+}
+
+.rb-album-tabs a.is-active {
+  color: #111;
+  border-bottom-color: #111;
+}
+
+.rb-albums.is-tabbed .rb-album {
+  display: none;
+}
+
+.rb-albums.is-tabbed .rb-album.is-active {
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .rb-album-tabs { gap: 22px; padding: 16px 10px; }
+  .rb-album-tabs a { font-size: 11px; letter-spacing: 0.08em; }
+}
+
 .rb-album {
-  padding: 90px 0 30px;
+  padding: 60px 0 30px;
 }
 
 .rb-album__head {

@@ -74,4 +74,37 @@
     e.preventDefault();
     open(link);
   });
+
+  /* ---------- Abas: mostra um álbum por vez ---------- */
+  var albums = document.querySelector('.rb-albums');
+  if (!albums) return;
+  var sections = Array.prototype.slice.call(albums.querySelectorAll('.rb-album'));
+  var tabs = Array.prototype.slice.call(albums.querySelectorAll('.rb-album-tabs a'));
+  var ids = sections.map(function (sec) { return sec.id; });
+
+  function selectAlbum(id, scroll) {
+    if (ids.indexOf(id) === -1) id = ids[0];
+    sections.forEach(function (sec) { sec.classList.toggle('is-active', sec.id === id); });
+    tabs.forEach(function (tab) {
+      var on = tab.getAttribute('href') === '#' + id;
+      tab.classList.toggle('is-active', on);
+      if (on) tab.setAttribute('aria-current', 'true'); else tab.removeAttribute('aria-current');
+    });
+    if (scroll === undefined) return; // carregamento inicial: não mexe no endereço
+    if (history.replaceState) history.replaceState(null, '', '#' + id);
+    if (scroll) albums.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  albums.classList.add('is-tabbed');
+  selectAlbum(location.hash.slice(1));
+
+  // capas do topo e abas trocam o álbum (as capas também rolam até ele)
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = a.getAttribute('href').slice(1);
+    if (ids.indexOf(id) === -1) return;
+    e.preventDefault();
+    selectAlbum(id, !a.closest('.rb-album-tabs'));
+  });
 })();

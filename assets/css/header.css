@@ -190,3 +190,24 @@
 
   /*-------------------------------------------------------------------------------------------------------------------------------*/
  
+
+/* Tela de carregamento das páginas WISO (A Cineasta, Contato):
+   branca como nas demais páginas, com a logo no lugar do "S / loading..." do template */
+.preloader-text {
+  background: #fff;
+}
+
+.rb-preloader-logo {
+  height: 90px;
+  width: auto;
+  animation: rb-preloader-pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes rb-preloader-pulse {
+  0%, 100% { opacity: 0.35; }
+  50%      { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rb-preloader-logo { animation: none; }
+}
