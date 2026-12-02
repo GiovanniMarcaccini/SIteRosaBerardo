@@ -43,7 +43,7 @@
     const logoImg = document.getElementById("rb-footer-logo-img");
     const logoLink = document.getElementById("rb-footer-logo-link");
     if (logoImg && !logoImg.getAttribute("src")) {
-      logoImg.src = "assets/img/logo/logo.png";
+      logoImg.src = "assets/img/logo/logo.webp";
     }
     if (logoLink) {
       logoLink.href = "index.html";
