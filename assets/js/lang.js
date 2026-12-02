@@ -127,6 +127,7 @@
     'Cidade de Goiás': { en: 'City of Goiás', fr: 'Ville de Goiás' },
     'Asolo, Itália': { en: 'Asolo, Italy', fr: 'Asolo, Italie' },
     'Roma, Itália': { en: 'Rome, Italy', fr: 'Rome, Italie' },
+    'Festival Internacional de Cinema e Vídeo Ambiental': { en: 'International Environmental Film and Video Festival', fr: 'Festival international du film et de la vidéo environnementaux' },
     'Retratos da vida selvagem no Brasil e no Canadá. “Fotografar a fauna é um desafio e ao mesmo tempo um privilégio.”': { en: 'Wildlife portraits from Brazil and Canada. “Photographing wildlife is both a challenge and a privilege.”', fr: 'Portraits de la faune au Brésil et au Canada. « Photographier la faune est à la fois un défi et un privilège. »' },
     'Arte e expressão visual: fotografias que dialogam com a pintura impressionista.': { en: 'Art and visual expression: photographs in dialogue with impressionist painting.', fr: 'Art et expression visuelle : des photographies en dialogue avec la peinture impressionniste.' },
     'Lagos, florestas e estações do Canadá, um olhar sobre a paisagem e a consciência ambiental.': { en: 'Canada\'s lakes, forests and seasons: a look at landscape and environmental awareness.', fr: 'Lacs, forêts et saisons du Canada : un regard sur le paysage et la conscience environnementale.' },
