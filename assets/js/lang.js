@@ -104,6 +104,35 @@
 
     /* ── Footer partial ── */
     'Todos os direitos reservados.': { en: 'All rights reserved.', fr: 'Tous droits réservés.' },
+
+    /* ── A Cineasta / Galeria (conteúdo real, dez/2026) ── */
+    'A CINEASTA': { en: 'THE FILMMAKER', fr: 'LA CINÉASTE' },
+    'Cineasta, fotógrafa, jornalista, roteirista e produtora. Doutora em Cinema pela Sorbonne (França) e pós-doutora pela Université du Québec à Montréal (UQAM), é professora de cinema e fotografia na Faculdade de Artes Visuais da Universidade Federal de Goiás (FAV/UFG). Paulista radicada em Goiânia, dedica-se a imagens sobre cultura, identidade, alteridade, gênero e etnia.': { en: 'Filmmaker, photographer, journalist, screenwriter and producer. PhD in Cinema from the Sorbonne (France) and postdoctoral fellow at the Université du Québec à Montréal (UQAM), she teaches cinema and photography at the School of Visual Arts of the Federal University of Goiás (FAV/UFG). Born in São Paulo and based in Goiânia, she creates images about culture, identity, otherness, gender and ethnicity.', fr: 'Cinéaste, photographe, journaliste, scénariste et productrice. Docteure en cinéma de la Sorbonne (France) et postdoctorante à l\'Université du Québec à Montréal (UQAM), elle enseigne le cinéma et la photographie à la Faculté d\'Arts Visuels de l\'Université Fédérale de Goiás (FAV/UFG). Née à São Paulo et installée à Goiânia, elle crée des images sur la culture, l\'identité, l\'altérité, le genre et l\'ethnicité.' },
+    'Trajetória': { en: 'Career', fr: 'Parcours' },
+    'Com mais de 30 curtas-metragens entre ficção, animação e documentário, Rosa Berardo leva a cultura goiana e brasileira a festivais no Brasil e no exterior. Seu acervo fotográfico sobre o Xingu, iniciado em 1985, foi exposto na Bienal Internacional de Arte de Roma, e sua atuação acadêmica a levou à presidência da Associação Brasileira de Estudos Canadenses (ABECAN). Em 2025, recebeu o título de Cidadã Vilaboense.': { en: 'With more than 30 short films across fiction, animation and documentary, Rosa Berardo brings the culture of Goiás and Brazil to festivals at home and abroad. Her photographic archive of the Xingu, begun in 1985, was shown at the International Art Biennial of Rome, and her academic work led her to preside over the Brazilian Association for Canadian Studies (ABECAN). In 2025 she was named an honorary citizen of the City of Goiás.', fr: 'Avec plus de 30 courts métrages de fiction, d\'animation et documentaires, Rosa Berardo porte la culture de Goiás et du Brésil dans des festivals au Brésil et à l\'étranger. Son fonds photographique sur le Xingu, commencé en 1985, a été exposé à la Biennale internationale d\'art de Rome, et son parcours universitaire l\'a menée à la présidence de l\'Association brésilienne d\'études canadiennes (ABECAN). En 2025, elle a reçu le titre de citoyenne d\'honneur de la ville de Goiás.' },
+    'Cinema': { en: 'Cinema', fr: 'Cinéma' },
+    'documentário, ficção e animação': { en: 'documentary, fiction and animation', fr: 'documentaire, fiction et animation' },
+    'Fotografia': { en: 'Photography', fr: 'Photographie' },
+    'Xingu, fauna, paisagens e retratos': { en: 'Xingu, wildlife, landscapes and portraits', fr: 'Xingu, faune, paysages et portraits' },
+    'Pesquisa e ensino': { en: 'Research and teaching', fr: 'Recherche et enseignement' },
+    'FAV/UFG e estudos canadenses': { en: 'FAV/UFG and Canadian studies', fr: 'FAV/UFG et études canadiennes' },
+    'ATUAÇÃO': { en: 'WORK', fr: 'ACTIVITÉS' },
+    'Cinema, fotografia e universidade: três frentes de um mesmo olhar sobre a memória e a identidade brasileiras.': { en: 'Cinema, photography and the university: three sides of a single gaze on Brazilian memory and identity.', fr: 'Cinéma, photographie et université : trois facettes d\'un même regard sur la mémoire et l\'identité brésiliennes.' },
+    'CINEMA': { en: 'CINEMA', fr: 'CINÉMA' },
+    'FOTOGRAFIA': { en: 'PHOTOGRAPHY', fr: 'PHOTOGRAPHIE' },
+    'PESQUISA E ENSINO': { en: 'RESEARCH AND TEACHING', fr: 'RECHERCHE ET ENSEIGNEMENT' },
+    'Do acervo do Xingu, iniciado em 1985 durante uma reportagem, às séries recentes de fauna e paisagens do Brasil e do Canadá, a fotografia acompanha toda a trajetória de Rosa, com exposições no Brasil e no exterior.': { en: 'From the Xingu archive, begun in 1985 during a news assignment, to recent series of wildlife and landscapes in Brazil and Canada, photography runs through Rosa\'s whole career, with exhibitions in Brazil and abroad.', fr: 'Du fonds sur le Xingu, commencé en 1985 lors d\'un reportage, aux séries récentes sur la faune et les paysages du Brésil et du Canada, la photographie accompagne tout le parcours de Rosa, avec des expositions au Brésil et à l\'étranger.' },
+    'Comenda da Ordem do Mérito Anhanguera.': { en: 'Order of Anhanguera Merit.', fr: 'Ordre du Mérite Anhanguera.' },
+    'Título de Cidadã Vilaboense, concedido pela Câmara Municipal da Cidade de Goiás.': { en: 'Honorary citizenship of the City of Goiás, granted by its City Council.', fr: 'Titre de citoyenne d\'honneur de la ville de Goiás, décerné par son conseil municipal.' },
+    'Cidade de Goiás': { en: 'City of Goiás', fr: 'Ville de Goiás' },
+    'Asolo, Itália': { en: 'Asolo, Italy', fr: 'Asolo, Italie' },
+    'Roma, Itália': { en: 'Rome, Italy', fr: 'Rome, Italie' },
+    'Retratos da vida selvagem no Brasil e no Canadá. “Fotografar a fauna é um desafio e ao mesmo tempo um privilégio.”': { en: 'Wildlife portraits from Brazil and Canada. “Photographing wildlife is both a challenge and a privilege.”', fr: 'Portraits de la faune au Brésil et au Canada. « Photographier la faune est à la fois un défi et un privilège. »' },
+    'Arte e expressão visual: fotografias que dialogam com a pintura impressionista.': { en: 'Art and visual expression: photographs in dialogue with impressionist painting.', fr: 'Art et expression visuelle : des photographies en dialogue avec la peinture impressionniste.' },
+    'Lagos, florestas e estações do Canadá, um olhar sobre a paisagem e a consciência ambiental.': { en: 'Canada\'s lakes, forests and seasons: a look at landscape and environmental awareness.', fr: 'Lacs, forêts et saisons du Canada : un regard sur le paysage et la conscience environnementale.' },
+    'voltar aos álbuns': { en: 'back to albums', fr: 'retour aux albums' },
+    'Ver a filmografia completa': { en: 'See the full filmography', fr: 'Voir la filmographie complète' },
+    'siga no instagram': { en: 'follow on instagram', fr: 'suivre sur instagram' },
     'Desenvolvido por':             { en: 'Developed by',         fr: 'Développé par' },
     'Voltar ao topo':     { en: 'Back to top',      fr: 'Retour en haut' },
 
@@ -208,7 +237,8 @@
    * equivalente em português (para usar como chave do dict).
    */
   function toPtKey(text) {
-    var t = text.trim();
+    // ignora quebras de linha/indentação do HTML (texto em várias linhas também é encontrado)
+    var t = text.replace(/\s+/g, ' ').trim();
     if (!t) return null;
 
     // Chave direta (texto já é PT)

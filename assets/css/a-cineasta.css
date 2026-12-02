@@ -1,0 +1,52 @@
+/* Página A Cineasta
+   O CSS do Modesto (usado na seção Atuação) troca a fonte do body por uma que esta página
+   não carrega, e o texto caía em Times New Roman. Mantém o par do WISO: Playfair + Open Sans. */
+body.about {
+  font-family: 'Open Sans', sans-serif;
+}
+
+#atuacao .h2,
+#atuacao .h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+#atuacao .simple-article.grey {
+  background: transparent;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #777;
+}
+
+/* Áreas de atuação (no lugar das barras de habilidade do template) */
+.rb-areas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.rb-areas li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.rb-areas li:first-child {
+  padding-top: 0;
+}
+
+.rb-areas b {
+  font-family: 'Raleway', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #111;
+}
+
+.rb-areas span {
+  font-size: 15px;
+  color: #777;
+}
