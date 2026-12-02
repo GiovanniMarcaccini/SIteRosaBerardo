@@ -108,6 +108,10 @@
         $('.swiper-container').each(function () {
             var $t = $(this);
 
+            // [Rosa Berardo] sliders do template Modesto marcados com data-wiso-skip já são
+            // criados pelo global.js; criar um segundo slider por cima reseta o slide inicial.
+            if ($t.is('[data-wiso-skip]')) { initIterator++; return; }
+
             var index = 'swiper-unique-id-' + initIterator;
             $t.addClass('swiper-' + index + ' initialized').attr('id', index);
             $t.parent().find('.swiper-pagination').addClass('swiper-pagination-' + index);
@@ -334,13 +338,18 @@
     }
 
 
+    // [Rosa Berardo] só age em sliders .full_screen_slider do WISO; nas setas do
+    // template Modesto (home) não há slider WISO e a chamada gerava erro no console.
+    function fullScreenSwiper(btn) {
+        return swipers['swiper-' + $(btn).parent().parent().parent().find('.full_screen_slider').attr('id')];
+    }
     $('.slider-click.left').on('click', function () {
-        swipers['swiper-' + $(this).parent().parent().parent().find('.full_screen_slider').attr('id')].slidePrev();
-        swipers['swiper-' + $(this).parent().parent().parent().find('.full_screen_slider').attr('id')].startAutoplay();
+        var sw = fullScreenSwiper(this);
+        if (sw) { sw.slidePrev(); sw.startAutoplay(); }
     });
     $('.slider-click.right').on('click', function () {
-        swipers['swiper-' + $(this).parent().parent().parent().find('.full_screen_slider').attr('id')].slideNext();
-        swipers['swiper-' + $(this).parent().parent().parent().find('.full_screen_slider').attr('id')].startAutoplay();
+        var sw = fullScreenSwiper(this);
+        if (sw) { sw.slideNext(); sw.startAutoplay(); }
     });
 
     $(window).on('load resize', function() {
