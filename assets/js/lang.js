@@ -132,6 +132,7 @@
     'Arte e expressão visual: fotografias que dialogam com a pintura impressionista.': { en: 'Art and visual expression: photographs in dialogue with impressionist painting.', fr: 'Art et expression visuelle : des photographies en dialogue avec la peinture impressionniste.' },
     'Lagos, florestas e estações do Canadá, um olhar sobre a paisagem e a consciência ambiental.': { en: 'Canada\'s lakes, forests and seasons: a look at landscape and environmental awareness.', fr: 'Lacs, forêts et saisons du Canada : un regard sur le paysage et la conscience environnementale.' },
     'voltar aos álbuns': { en: 'back to albums', fr: 'retour aux albums' },
+    'Mensagem enviada! Obrigada pelo contato, responderei em breve.': { en: 'Message sent! Thank you for reaching out, I will reply soon.', fr: 'Message envoyé ! Merci pour votre message, je vous répondrai bientôt.' },
     'Animais': { en: 'Animals', fr: 'Animaux' },
     'Fine Arts': { en: 'Fine Arts', fr: 'Beaux-arts' },
     'Canadá': { en: 'Canada', fr: 'Canada' },

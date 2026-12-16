@@ -58,10 +58,15 @@
                                     <div role="form" class="wpcf7" id="wpcf7-f3290-p3218-o1" lang="pt-BR"
                                          dir="ltr">
                                         <div class="screen-reader-response"></div>
-                                        <form action="https://formspree.io/f/SEU_ID_AQUI" method="post"
-                                              class="wpcf7-form" novalidate="novalidate">
-                                            <input type="hidden" name="_subject" value="Contato - Rosa Berardo" />
-                                            <input type="hidden" name="_next" value="contato.html?success=true" />
+                                        <!-- Formulário via FormSubmit: as mensagens chegam em rosaberardocinemaefotografia@gmail.com.
+                                             Na 1ª mensagem, o FormSubmit manda um e-mail de ativação para esse endereço (clicar uma vez). -->
+                                        <p class="rb-form-ok" hidden>Mensagem enviada! Obrigada pelo contato, responderei em breve.</p>
+                                        <form action="https://formsubmit.co/rosaberardocinemaefotografia@gmail.com" method="post"
+                                              class="wpcf7-form">
+                                            <input type="hidden" name="_subject" value="Contato pelo site - Rosa Berardo" />
+                                            <input type="hidden" name="_next" value="https://rosaberardo.com.br/contato.html#enviado" />
+                                            <input type="hidden" name="_template" value="table" />
+                                            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
                                             <p>
                                                 <span class="wpcf7-form-control-wrap name">
                                                     <input type="text" name="name" value="" size="40"
@@ -118,7 +123,7 @@
                                         </div>
                                         <div class="content-item">
                                             <h5 class="title">email:</h5>
-                                            <a href="mailto:contato@rosaberardo.com" class="email">contato@rosaberardo.com</a>
+                                            <a href="mailto:rosaberardocinemaefotografia@gmail.com" class="email">rosaberardocinemaefotografia@gmail.com</a>
                                         </div>
                                     </div>
                                 </div>
@@ -144,6 +149,13 @@
 <script type="text/javascript" src="assets/vendor/wiso/js/parallax.js"></script>
 <script type="text/javascript" src="assets/vendor/wiso/js/imagesloaded.min.js"></script>
 <!-- Nota: partials.js não é necessário aqui pois o header e footer estão inline -->
+<script>
+    // volta do FormSubmit: mostra a confirmação de envio
+    if (location.hash === '#enviado') {
+        var ok = document.querySelector('.rb-form-ok');
+        if (ok) ok.hidden = false;
+    }
+</script>
 <script src="assets/js/partials.js"></script>
 <script src="assets/js/lang.js"></script>
 </body>

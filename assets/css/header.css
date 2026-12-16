@@ -211,3 +211,14 @@
 @media (prefers-reduced-motion: reduce) {
   .rb-preloader-logo { animation: none; }
 }
+
+
+/* Contato: confirmação após enviar o formulário */
+.rb-form-ok {
+  margin: 0 0 24px;
+  padding: 14px 18px;
+  border-left: 3px solid #111;
+  background: #f6f6f6;
+  font-size: 14px;
+  color: #111;
+}
