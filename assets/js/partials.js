@@ -43,7 +43,7 @@
     const logoImg = document.getElementById("rb-footer-logo-img");
     const logoLink = document.getElementById("rb-footer-logo-link");
     if (logoImg && !logoImg.getAttribute("src")) {
-      logoImg.src = "assets/img/logo/logo.webp";
+      logoImg.src = "assets/img/logo/logo-branco.webp";  // versão branca sobre o fundo escuro do rodapé
     }
     if (logoLink) {
       logoLink.href = "index.html";
